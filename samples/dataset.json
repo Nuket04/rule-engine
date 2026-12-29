@@ -1,0 +1,38 @@
+[
+  {
+    "requestId": "EXP-2026-0001",
+    "amount": 2500,
+    "currency": "TRY",
+    "department": "Engineering",
+    "requesterRole": "Developer",
+    "isWeekend": false,
+    "hasReceipt": true
+  },
+  {
+    "requestId": "EXP-2026-0002",
+    "amount": 8500,
+    "currency": "TRY",
+    "department": "Engineering",
+    "requesterRole": "SeniorDeveloper",
+    "isWeekend": false,
+    "hasReceipt": true
+  },
+  {
+    "requestId": "EXP-2026-0003",
+    "amount": 18500,
+    "currency": "TRY",
+    "department": "Engineering",
+    "requesterRole": "SeniorDeveloper",
+    "isWeekend": false,
+    "hasReceipt": true
+  },
+  {
+    "requestId": "EXP-2026-0004",
+    "amount": 9000,
+    "currency": "TRY",
+    "department": "Engineering",
+    "requesterRole": "Developer",
+    "isWeekend": false,
+    "hasReceipt": false
+  }
+]

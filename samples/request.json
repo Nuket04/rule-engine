@@ -1,0 +1,9 @@
+{
+  "requestId": "EXP-2026-0042",
+  "amount": 18500,
+  "currency": "TRY",
+  "department": "Engineering",
+  "requesterRole": "SeniorDeveloper",
+  "isWeekend": false,
+  "hasReceipt": true
+}

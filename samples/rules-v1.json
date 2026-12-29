@@ -1,0 +1,38 @@
+{
+  "version": "1.0",
+  "conflictPolicy": "DENY_OVERRIDES",
+  "rules": [
+    {
+      "id": "R-001",
+      "name": "Faturasız Yüksek Tutar Reddi",
+      "priority": 100,
+      "condition": {
+        "all": [
+          { "field": "amount", "operator": "gt", "value": 5000 },
+          { "field": "hasReceipt", "operator": "eq", "value": false }
+        ]
+      },
+      "action": {
+        "decision": "DENY",
+        "reason": "5000 TRY üzerindeki masraflarda fatura zorunludur."
+      }
+    },
+    {
+      "id": "R-002",
+      "name": "Mühendislik Yönetici Onayı",
+      "priority": 50,
+      "condition": {
+        "all": [
+          { "field": "department", "operator": "in", "value": ["Engineering", "Platform"] },
+          { "field": "amount", "operator": "gt", "value": 10000 },
+          { "not": { "field": "requesterRole", "operator": "eq", "value": "VP" } }
+        ]
+      },
+      "action": {
+        "decision": "REQUIRE_APPROVAL",
+        "approverRole": "EngineeringManager",
+        "reason": "10000 TRY üzeri mühendislik masrafları yönetici onayı gerektirir."
+      }
+    }
+  ]
+}
